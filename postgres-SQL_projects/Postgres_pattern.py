@@ -23,7 +23,7 @@ CONFIGURATIONS = {
     'port' : '5432',
     'database' : 'repeating',
     'user' : 'postgres',
-    'password' : '0631'
+    'password' : '[YOUR PASSWORD]'
 }
 
 conn = psycopg2.connect(**CONFIGURATIONS)
